@@ -45,7 +45,7 @@ The project separates application concerns cleanly across:
 ### Delete Student Profile
 <img width="1907" height="922" alt="delete" src="https://github.com/user-attachments/assets/5e7f4766-c317-4f1a-bcd2-76b5b93a224a" />
 
-### View Updated All Student Profiles![Uploading Profile.png…]()
+### View Updated All Student Profiles
 <img width="593" height="803" alt="after delete" src="https://github.com/user-attachments/assets/62efb1ca-74e4-4222-8859-5229fe2c5d11" />
 
 
