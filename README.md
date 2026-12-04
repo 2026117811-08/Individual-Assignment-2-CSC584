@@ -16,10 +16,13 @@ The project separates application concerns cleanly across:
 ## List of Implemented Features
 **Create Profile (`index.html` & `profile.jsp`):**
    * Submits new student profile details through an HTML registration form (`POST`), inserts the record into the MySQL `Profile` table and displays a confirmation card.
+
 **View All Profiles (`viewProfiles.jsp`):**
    * Retrieves and displays all stored student profiles from the database in a list with quick-action buttons.
+
  **Search Profile (`searchProfile.jsp`):**
    * Allows users to search for specific student profiles dynamically by **Student ID** or **Full Name** using SQL `LIKE` pattern matching.
+
 **Edit Profile (`editProfile.jsp`):**
    * Pre-fills an existing student's details into an edit form (with `studentID` locked as the primary key) and updates the database record upon submission.
 
