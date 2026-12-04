@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Form</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="video/video.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <h2>Personal Profile Registration</h2>
+        <form action="ProfileServlet" method="post">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="studentID">Student ID:</label>
+                <input type="text" id="studentID" name="studentID" required>
+            </div>
+
+            <div class="form-group">
+                <label for="programme">Programme:</label>
+                <input type="text" id="programme" name="programme" placeholder="e.g., CS230" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="hobbies">Hobbies:</label>
+                <input type="text" id="hobbies" name="hobbies" placeholder="e.g., Reading, Gaming, Football" required>
+            </div>
+
+            <div class="form-group">
+                <label for="intro">Short Self-Introduction:</label>
+                <textarea id="intro" name="intro" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Submit Profile</button>
+        </form>
+        <a href="ProfileServlet?action=view" class="btn-back btn-secondary">View All Profiles</a>
+    </div>
+</body>
+</html>

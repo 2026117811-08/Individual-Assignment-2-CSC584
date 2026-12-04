@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 100%;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #34495e;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.btn, .btn-back {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.btn:hover, .btn-back:hover {
+    background-color: #2980b9;
+}
+
+.btn-secondary {
+    background-color: #7f8c8d;
+}
+
+.btn-secondary:hover {
+    background-color: #636e72;
+}
+
+.btn-edit {
+    background-color: #660033;
+}
+
+.btn-edit:hover {
+    background-color: #BB005E;
+}
+
+.btn-delete {
+    background-color: #DC0027;
+}
+
+.btn-delete:hover {
+    background-color: #FF3558;
+}
+
+.btn-search {
+    background-color: #E37383; 
+}
+
+.btn-search:hover {
+    background-color: #E0BFB8;
+}
+
+.btn-update {
+    background-color: E30B5C; 
+}
+
+.btn-update:hover {
+    background-color: #E0BFB8;
+}
+
+.profile-details p {
+    margin-bottom: 12px;
+    color: #444;
+    font-size: 15px;
+}
+
+.bio-section {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-left: 4px solid #3498db;
+}
+
+.bio-text {
+    margin-top: 5px;
+    white-space: pre-wrap;
+}
+
+.profile-divider {
+    border: 0;
+    border-top: 1px solid #e0e0e0;
+    margin: 25px 0;
+}
+
+body.edit-page {
+    background-color: #fdeef4; 
+}
+
