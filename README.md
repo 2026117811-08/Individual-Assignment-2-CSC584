@@ -20,7 +20,7 @@ The project separates application concerns cleanly across:
    * Retrieves and displays all stored student profiles from the database in a list with quick-action buttons.
  **Search Profile (`searchProfile.jsp`):**
    * Allows users to search for specific student profiles dynamically by **Student ID** or **Full Name** using SQL `LIKE` pattern matching.
-**Edit / Update Profile (`editProfile.jsp`):**
+**Edit Profile (`editProfile.jsp`):**
    * Pre-fills an existing student's details into an edit form (with `studentID` locked as the primary key) and updates the database record upon submission.
 
 **Delete Profile (`deleteProfile.jsp`):**
